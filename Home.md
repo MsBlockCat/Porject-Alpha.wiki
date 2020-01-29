@@ -1,4 +1,4 @@
-Welcome to the Project-Omega wiki!
+Welcome to the Porject Alpha wiki!
 
 Here you'll find out a lot of stuff about how to play the game, as well as details of the story line and the code that makes this thing work!
 
