@@ -14,9 +14,9 @@ Puts a divider (made of 110 dashes) on the player's screen, taking up one line. 
 `Stuff.Divider();` puts 110 dashes on screen.
 
 ## Stuff.PotentialDebugMenu();
-If debug mode (boolean `DebugMode`) is enabled, this'll show a useful menu to help figure out why something isn't working right.
+If debug mode (boolean `Stuff.DebugMode`) is enabled, this'll show a useful menu to help figure out why something isn't working right.
 ### Example:
-`Stuff.PotentialDebugMenu();`, if `DebugMode` is true, will show the debug menu on screen.
+`Stuff.PotentialDebugMenu();`, if `Stuff.DebugMode` is true, will show the debug menu on screen.
 
 
 # Full Screen Menus
@@ -84,22 +84,22 @@ Supports 1 to 4 strings, aka choices. Shows the player these choices, and lets t
 # Typers
 
 ## Stuff.typeln(string);
-Types out "string" on screen at the speed (integer `FancyTypingSpeed`) chosen by the player. The next text displayed will be on the next line. Basically a fancier version of `System.out.println();`.
+Types out "string" on screen at the speed (integer `Stuff.FancyTypingSpeed`) chosen by the player. The next text displayed will be on the next line. Basically a fancier version of `System.out.println();`.
 ### Example:
 'Stuff.typeln("My name is Bob and I like cheese");' will type "My name is Bob and I like cheese".
 
 ## Stuff.TypeLine(string);
-Types out "string" on screen at the speed (integer `FancyTypingSpeed`) chosen by the player. The next text displayed will be on the next line. Basically a fancier version of `System.out.println();`.
+Types out "string" on screen at the speed (integer `Stuff.FancyTypingSpeed`) chosen by the player. The next text displayed will be on the next line. Basically a fancier version of `System.out.println();`.
 ### Example:
 'Stuff.TypeLine("My name is Bob and I like cheese");' will type "My name is Bob and I like cheese".
 
 ## Stuff.type(string);
-Types out "string" on screen at the speed (integer `FancyTypingSpeed`) chosen by the player. Basically a fancier version of `System.out.print();`.
+Types out "string" on screen at the speed (integer `Stuff.FancyTypingSpeed`) chosen by the player. Basically a fancier version of `System.out.print();`.
 ### Example:
 'Stuff.type("My name is Bob and I like cheese");' will type "My name is Bob and I like cheese".
 
 ## Stuff.Type(string);
-Types out "string" on screen at the speed (integer `FancyTypingSpeed`) chosen by the player. Basically a fancier version of `System.out.print();`.
+Types out "string" on screen at the speed (integer `Stuff.FancyTypingSpeed`) chosen by the player. Basically a fancier version of `System.out.print();`.
 ### Example:
 'Stuff.Type("My name is Bob and I like cheese");' will type "My name is Bob and I like cheese".
 
