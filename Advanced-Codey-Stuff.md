@@ -36,6 +36,9 @@ Pulls up the credits for the player. This will take up the whole screen.
 ### Example:
 `Stuff.Credits();` shows the credits.
 
+## Stuff.AboutMenu();
+Pulls up the about menu for the player, which gives info about the game. This will take up the whole screen.
+
 
 # Saving and Loading Stuff
 
@@ -73,13 +76,17 @@ Converts "int" to a boolean. 1 is true, 0 is false.
 `if (Stuff.IntToBoolean(1))` gives true.
 
 
-# Fancy Choice Thing
+# Story Stuff
 
 ## Stuff.PlayerChoice(string1, string2, string3, string4);
 Supports 1 to 4 strings, aka choices. Shows the player these choices, and lets them choose one. It then returns the choice the player chooses. Has fancy dynamic grammar to have a natural feeling to it.
 ### Example:
 `Stuff.PlayerChoice("potatoes", "cheese", "lasagna");` might show to the player "You can decide between potatoes, cheese, or lasagna." It will only let the player and code move on when "potatoes", "cheese", or "lasagna" are typed in.
 
+## Stuff.StoryEnding();
+Properly ends the story, and gives the user an option to return to the menu when they're ready.
+### Example:
+`Stuff.StoryEnding();` would be used after an ending to the story.
 
 # Typers
 
