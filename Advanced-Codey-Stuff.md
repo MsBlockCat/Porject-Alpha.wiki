@@ -79,9 +79,9 @@ Converts "int" to a boolean. 1 is true, 0 is false.
 # Story Stuff
 
 ## Stuff.PlayerChoice(string1, string2, string3, string4);
-Supports 1 to 4 strings, aka choices. Shows the player these choices, and lets them choose one. It then returns the choice the player chooses. Has fancy dynamic grammar to have a natural feeling to it.
+Supports 1 to 4 strings, aka choices. Shows the player these choices, and lets them choose one. It then returns the choice the player chooses. Has fancy dynamic grammar to have a natural feeling to it. Please note that only one of these can be used per story location.
 ### Example:
-`Stuff.PlayerChoice("potatoes", "cheese", "lasagna");` might show to the player "You can decide between potatoes, cheese, or lasagna." It will only let the player and code move on when "potatoes", "cheese", or "lasagna" are typed in.
+`switch (Stuff.PlayerChoice("potatoes", "cheese", "lasagna"))` might show to the player "You can decide between potatoes, cheese, or lasagna." It will only let the player and code move on when "potatoes", "cheese", or "lasagna" are typed in. Then, you would have `case "potatoes":`, `case "cheese":`, and `case "lasagna":` do stuff.
 
 ## Stuff.StoryEnding();
 Properly ends the story, and gives the user an option to return to the menu when they're ready.
@@ -114,7 +114,7 @@ Types out "string" on screen at the speed (integer `Stuff.FancyTypingSpeed`) cho
 # Random Integer Picker
 
 ## Stuff.RandomInt(int1, int2);
-Gives back a random integer between "int1" and "int2", inclusive. If nothing is inside the (), `Stuff.RandomInt()` defaults to a random number between 1 and 10, inclusive.
+Gives back a random integer between "int1" and "int2", inclusive. If nothing is inside the (), `Stuff.RandomInt()` defaults to a random number between 1 and 10, inclusive. Please note that only one of these can be used per story location, and it can't be used outside the story.
 ### Example:
 `Stuff.RandomInt(1, 100)` will give back a random integer between 1 and 100, including the possibility of 1 and 100.
 
