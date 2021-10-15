@@ -1,6 +1,7 @@
 Here's the framework stuff created to make making this game simpler, make the experience more consistent, and make the game take up less space!
 
 
+
 # Display Stuff That Takes Up Part Of The Screen
 
 ## Stuff.HitEnter(int);
