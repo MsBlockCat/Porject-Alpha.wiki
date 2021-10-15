@@ -1,5 +1,6 @@
 ## Error 1: The starting area of the modern day branch of the story, method GoToModernBranch, was told to go to [StartingPosition], which isn't a place!
 
+
 ## Error 2: The starting area of the space branch of the story, method GoToSpaceBranch, was told to go to [StartingPosition], which isn't a place!
 
 ## Error 3: The starting area of the goat branch of the story, method GoToGoatBranch, was told to go to [StartingPosition], which isn't a place!
